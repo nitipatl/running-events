@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:33:08+07:00",
+ "updated": "2026-11-29T03:39:20+07:00",
  "items": [
   {
    "date": "2026-11-23",
@@ -27,34 +27,44 @@
    "title": "🏃 Shakeout 20 min"
   },
   {
+   "date": "2026-11-28",
+   "start": "06:00",
+   "title": "😴 Rest"
+  },
+  {
+   "date": "2026-11-29",
+   "start": "06:00",
+   "title": "🏃🏼 ATM 4.5K Fun Run (HR ≤140)"
+  },
+  {
    "date": "2026-11-30",
    "start": "06:00",
-   "title": "🏃 Easy 40 min"
+   "title": "😴 Rest"
   },
   {
    "date": "2026-12-01",
    "start": "06:00",
-   "title": "🏃 Easy 30 min + strides"
+   "title": "🏃🏼 Easy 30 min (HR ≤145) / 🧘 Pilates 60 min (light)"
   },
   {
    "date": "2026-12-02",
    "start": "06:00",
-   "title": "🏃🏼 Easy 25 min / 🧘 Pilates short"
+   "title": "🏃🏼 Easy 20 min (HR ≤145)"
   },
   {
    "date": "2026-12-03",
    "start": "06:00",
-   "title": "🏃 Easy 25 min"
+   "title": "🧘 Pilates ≤45 min (light mobility)"
   },
   {
    "date": "2026-12-04",
    "start": "06:00",
-   "title": "🏃 Shakeout 20 min"
+   "title": "🏃🏼 Easy 15-20 min (HR ≤145)"
   },
   {
    "date": "2026-12-05",
    "start": "06:00",
-   "title": "🏃 Shakeout 15 min"
+   "title": "🏃🏼 Shakeout 15 min (HR ≤150)"
   }
  ]
 }
