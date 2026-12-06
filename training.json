@@ -1,35 +1,40 @@
 {
- "updated": "2026-12-06T18:07:03+07:00",
+ "updated": "2026-12-07T02:38:24+07:00",
  "items": [
   {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "start": "06:00",
    "title": "😴 Rest"
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-08",
    "start": "06:00",
-   "title": "慢跑🏼 Easy 30 min (HR ≤145)"
+   "title": "😴 Rest"
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-09",
    "start": "06:00",
-   "title": "🏃🏼 Easy 20 min (HR ≤145)"
+   "title": "🧘 Light Yoga / Pilates 45 min"
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-10",
    "start": "06:00",
-   "title": "🧘 Pilates 60 min (light)"
+   "title": "🏃🏼 Easy 20 min / Walk 30-40 min"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-11",
    "start": "06:00",
-   "title": "🏃🏼 Easy 15-20 min (HR ≤145)"
+   "title": "😴 Rest"
   },
   {
-   "date": "2026-12-05",
-   "start": "06:30",
-   "title": "🏃🏼 Shakeout 15 min (HR ≤150)"
+   "date": "2026-12-12",
+   "start": "06:00",
+   "title": "🏃🏼 Easy 25-35 min"
+  },
+  {
+   "date": "2026-12-13",
+   "start": "06:00",
+   "title": "🏃🏼 Easy 30-40 min"
   }
  ]
 }
