@@ -1,4 +1,40 @@
 {
- "updated": "2026-12-28T02:27:19+07:00",
- "items": []
+ "updated": "2026-12-28T08:48:21+07:00",
+ "items": [
+  {
+   "date": "2026-12-28",
+   "start": "06:00",
+   "title": "🏃🏼 Easy 30-35 min"
+  },
+  {
+   "date": "2026-12-29",
+   "start": "06:00",
+   "title": "🧘 Pilates 60 min"
+  },
+  {
+   "date": "2026-12-30",
+   "start": "06:00",
+   "title": "🏃🏼 Easy 40 min"
+  },
+  {
+   "date": "2026-12-31",
+   "start": "06:00",
+   "title": "🏃🏼 Easy 35-40 min / 🏋️ Weight 35 min"
+  },
+  {
+   "date": "2027-01-01",
+   "start": "06:00",
+   "title": "😴 Rest"
+  },
+  {
+   "date": "2027-01-02",
+   "start": "06:00",
+   "title": "🏃🏼 Easy 45 min"
+  },
+  {
+   "date": "2027-01-03",
+   "start": "06:00",
+   "title": "🏃🏼 Long Run 65-75 min"
+  }
+ ]
 }
